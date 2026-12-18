@@ -1,0 +1,6 @@
+Datu kopa: Palmer Penguins (neapstrādātā versija penguins_raw.csv)
+Saite: https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins_raw.csv
+Tiešā lejupielādes saite: https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins_raw.csv
+Lejupielādes datums: 2026-12-18
+Licence: CC0 1.0 (publiskais īpašums)
+Oriģinālie autori: Gorman K.B., Williams T.D., Fraser W.R. (2014), Palmer Station Antarctica LTER (Antarktīda)
